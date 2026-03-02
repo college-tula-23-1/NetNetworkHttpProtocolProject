@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetNetworkHttpProtocolProject", "NetNetworkHttpProtocolProject\NetNetworkHttpProtocolProject.csproj", "{47665FDC-3FB2-4C8D-B236-2604D5E20619}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebServerApp", "WebServerApp\WebServerApp.csproj", "{C0049161-D5D0-4451-B203-A2117C44D447}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebServerRestApiApp", "WebServerRestApiApp\WebServerRestApiApp.csproj", "{2FC028AA-4889-4A27-ABD1-8432A424CE28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebClientRestApiApp", "WebClientRestApiApi\WebClientRestApiApp.csproj", "{9EE27BC4-854A-48E6-A3B5-AE632AB3D13E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataClientApp", "DataClientApp\DataClientApp.csproj", "{14C91FDC-A8D2-43AA-84BE-438D4D1BEDC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataServerApp", "DataServerApp\DataServerApp.csproj", "{9E544FE7-18E6-4115-8396-49FB7A436C0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47665FDC-3FB2-4C8D-B236-2604D5E20619}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47665FDC-3FB2-4C8D-B236-2604D5E20619}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47665FDC-3FB2-4C8D-B236-2604D5E20619}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47665FDC-3FB2-4C8D-B236-2604D5E20619}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0049161-D5D0-4451-B203-A2117C44D447}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0049161-D5D0-4451-B203-A2117C44D447}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0049161-D5D0-4451-B203-A2117C44D447}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0049161-D5D0-4451-B203-A2117C44D447}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FC028AA-4889-4A27-ABD1-8432A424CE28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FC028AA-4889-4A27-ABD1-8432A424CE28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FC028AA-4889-4A27-ABD1-8432A424CE28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FC028AA-4889-4A27-ABD1-8432A424CE28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EE27BC4-854A-48E6-A3B5-AE632AB3D13E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EE27BC4-854A-48E6-A3B5-AE632AB3D13E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EE27BC4-854A-48E6-A3B5-AE632AB3D13E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EE27BC4-854A-48E6-A3B5-AE632AB3D13E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14C91FDC-A8D2-43AA-84BE-438D4D1BEDC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14C91FDC-A8D2-43AA-84BE-438D4D1BEDC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14C91FDC-A8D2-43AA-84BE-438D4D1BEDC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14C91FDC-A8D2-43AA-84BE-438D4D1BEDC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E544FE7-18E6-4115-8396-49FB7A436C0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E544FE7-18E6-4115-8396-49FB7A436C0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E544FE7-18E6-4115-8396-49FB7A436C0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E544FE7-18E6-4115-8396-49FB7A436C0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0DC60914-FCAD-49EF-9E9C-F27F54DE2E5B}
+	EndGlobalSection
+EndGlobal
